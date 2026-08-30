@@ -1,0 +1,8 @@
+status: review
+goal: zipp-42
+issue: #42
+branch: agent/zipp-42
+workspace: /worktrees/zipp-42
+pull request: #91
+runner: none
+checkpoint: validate/after
